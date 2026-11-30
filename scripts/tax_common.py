@@ -59,7 +59,7 @@ def page(slug, title, desc, h1, kicker, intro, trust, calc, body, faqs, script, 
             f'{calc}</div></section><article class="mc-wrap mc-depth mc-tool-content">{body}'
             + (EMBED_NOTE if slug in EMBEDDABLE else '') +
             '<section class="mc-faq"><h2>Frequently asked questions</h2>' + ''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q, a in faqs)
-            + f'</section></article></main>{footer}<script src="/js/money-clock.js"></script>{script}</body></html>')
+            + f'</section></article></main>{footer}<script src="/js/money-clock.js"></script>{script}<script src="/js/share.js" defer></script></body></html>')
     open(f'tools/{slug}.html', 'w', encoding='utf-8').write(html)
     print('written', slug, len(html))
 

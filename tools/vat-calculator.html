@@ -71,4 +71,4 @@ if(v&&v[2]===0)h='<p>'+v[0]+' has no VAT. '+v[4]+'.</p>';$('vResult').innerHTML=
 function filt(){const q=$('vFilter').value.trim().toLowerCase();document.querySelectorAll('#vTable tbody tr').forEach(tr=>{tr.hidden=q&&!tr.textContent.toLowerCase().includes(q)})}
 document.addEventListener('DOMContentLoaded',()=>{rates();$('vCountry').addEventListener('change',()=>{rates();run()});['vRate','vCustom','vAmt'].forEach(id=>$(id).addEventListener('input',run));
 document.querySelectorAll('input[name=vMode]').forEach(e=>e.addEventListener('change',run));document.querySelectorAll('[data-action="vat"]').forEach(b=>b.addEventListener('click',run));
-$('vFilter').addEventListener('input',filt);run()})})();</script></body></html>
+$('vFilter').addEventListener('input',filt);run()})})();</script><script src="/js/share.js" defer></script></body></html>

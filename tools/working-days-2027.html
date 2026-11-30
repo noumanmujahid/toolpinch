@@ -95,4 +95,4 @@ let a=p($('bdStart').value),b=p($('bdEnd').value);if(b<a)[a,b]=[b,a];const rule=
 if($('bdInclusive').value==='0')a.setDate(a.getDate()+1);let n=0,h=[];
 for(let d=new Date(a);d<=b;d.setDate(d.getDate()+1)){const k=iso(d);if(d.getDay()===0||d.getDay()===6)continue;if(skip.includes(k)){h.push(d.toLocaleDateString('en-US',{month:'short',day:'numeric'}));continue}n++}
 $('bdResult').innerHTML='<p class="tp-big"><strong>'+n+'</strong> business day'+(n===1?'':'s')+'</p>'+(h.length?'<p>Skipped holidays: '+h.join(', ')+'.</p>':'<p>No holidays in this range.</p>')}
-document.addEventListener('DOMContentLoaded',()=>{['bdStart','bdEnd','bdRule','bdInclusive'].forEach(id=>$(id).addEventListener('input',run));run()})})();</script></body></html>
+document.addEventListener('DOMContentLoaded',()=>{['bdStart','bdEnd','bdRule','bdInclusive'].forEach(id=>$(id).addEventListener('input',run));run()})})();</script><script src="/js/share.js" defer></script></body></html>

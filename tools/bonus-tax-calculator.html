@@ -66,4 +66,4 @@ h+='<p class="tp-note">Your payslip in the bonus month may show more tax because
 else{const a=s*12,t=BT(a+b,D.P)-BT(a,D.P);h=table(f,[['Income tax (tax year 2027 slabs)',t]],b-t,b);h+='<p class="tp-note">Tax on the bonus is the extra tax on your annual salary plus bonus. Employers usually deduct it in the month the bonus is paid.</p>'}
 $('xResult').innerHTML=h}
 document.addEventListener('DOMContentLoaded',()=>{$('xC').addEventListener('change',()=>{const c=$('xC').value;$('xSal').value=c==='pk'?150000:c==='uk'?45000:60000;$('xBon').value=c==='pk'?150000:5000;vis();run()});
-['xSal','xBon','xSt','xState','xReg'].forEach(id=>$(id).addEventListener('input',run));document.querySelectorAll('[data-action="bonus"]').forEach(x=>x.addEventListener('click',run));vis();run()})})();</script></body></html>
+['xSal','xBon','xSt','xState','xReg'].forEach(id=>$(id).addEventListener('input',run));document.querySelectorAll('[data-action="bonus"]').forEach(x=>x.addEventListener('click',run));vis();run()})})();</script><script src="/js/share.js" defer></script></body></html>

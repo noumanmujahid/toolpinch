@@ -57,4 +57,4 @@ r+=s.b>s.a?'<p>That is '+m(s.b-s.a)+' an hour more than now ('+m(s.a)+'), or abo
 if(s.n)r+='<p class="tp-note">'+s.n+'.</p>';$('mwResult').innerHTML=r}
 function filt(){const q=$('mwFilter').value.trim().toLowerCase();document.querySelectorAll('#mwTable tbody tr').forEach(tr=>{tr.style.display=!q||tr.firstChild.textContent.toLowerCase().includes(q)?'':'none'})}
 document.addEventListener('DOMContentLoaded',()=>{['mwState','mwHours'].forEach(id=>$(id).addEventListener('input',run));
-document.querySelectorAll('[data-action="minimum-wage-2027"]').forEach(b=>b.addEventListener('click',run));$('mwFilter').addEventListener('input',filt);run()})})();</script></body></html>
+document.querySelectorAll('[data-action="minimum-wage-2027"]').forEach(b=>b.addEventListener('click',run));$('mwFilter').addEventListener('input',filt);run()})})();</script><script src="/js/share.js" defer></script></body></html>

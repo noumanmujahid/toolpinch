@@ -62,4 +62,4 @@ h+='<div class="tp-scroll"><table class="tp-table"><thead><tr><th></th><th class
 h+='<p>Effective tax rate <b>'+(a?(100*t/a).toFixed(2):'0.00')+'%</b>. Last year (tax year 2026) the tax on this salary was '+fmt(o/12)+' a month, so you '+(o>t?'save <b>'+fmt((o-t)/12)+'</b> a month ('+fmt(o-t)+' a year).':'pay the same.')+'</p>';
 h+='<p class="tp-note">Salaried individuals (salary over 75% of taxable income). EOBI, provident fund and other deductions by your employer are not included.</p>';$('pResult').innerHTML=h}
 document.addEventListener('DOMContentLoaded',()=>{['pSal','pPer'].forEach(id=>$(id).addEventListener('input',run));
-document.querySelectorAll('[data-action="pk-tax"]').forEach(b=>b.addEventListener('click',run));run()})})();</script></body></html>
+document.querySelectorAll('[data-action="pk-tax"]').forEach(b=>b.addEventListener('click',run));run()})})();</script><script src="/js/share.js" defer></script></body></html>

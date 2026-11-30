@@ -8,7 +8,7 @@ for slug, name in SLUGS.items():
     i = h.index('<div class="mc-calculator">'); j = h.index('</div></section><article', i)
     calc = h[i:j]
     k = h.index('<script src="/js/money-clock.js"></script>') + len('<script src="/js/money-clock.js"></script>')
-    script = h[k:h.index('</body>')]
+    script = h[k:h.index('</body>')].replace('<script src="/js/share.js" defer></script>', '')  # no share button inside embeds
     links = re.search(r'<link rel="stylesheet"[^>]*>(?:<link rel="stylesheet"[^>]*>)*', h)
     css = links.group(0) if links else '<link rel="stylesheet" href="/css/style.css"><link rel="stylesheet" href="/css/v2.css"><link rel="stylesheet" href="/css/money-clock.css?v=32">'
     out = ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'

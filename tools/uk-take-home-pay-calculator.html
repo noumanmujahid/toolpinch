@@ -82,4 +82,4 @@ const rows=[['Income tax',tax,1],['National Insurance',ni,0]];if(p>0)rows.push([
 const net=g-rows.reduce((a,r)=>a+r[1],0);renderRes($('kResult'),g,rows,net,fmt,$('per').value);
 $('kResult').insertAdjacentHTML('beforeend','<p class="tp-note">Personal Allowance used: '+fmt(pa)+(pa<12570?' (reduced by £1 for every £2 of income over £100,000)':'')+'. Tax code equivalent: '+(pa>=12570?'1257L':Math.floor(pa/10)+'L')+(sco?' (S prefix in Scotland)':'')+'.</p>')}
 document.addEventListener('DOMContentLoaded',()=>{['kGross','kReg','kPen','kSL','kPG','per'].forEach(id=>$(id).addEventListener('input',run));
-document.querySelectorAll('[data-action="uk-pay"]').forEach(b=>b.addEventListener('click',run));run()})})();</script></body></html>
+document.querySelectorAll('[data-action="uk-pay"]').forEach(b=>b.addEventListener('click',run));run()})})();</script><script src="/js/share.js" defer></script></body></html>

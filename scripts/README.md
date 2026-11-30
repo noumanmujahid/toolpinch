@@ -40,3 +40,7 @@ When a tax rate changes, edit the numbers in the matching script and run it agai
 | build_refund_date.py | /tools/tax-refund-schedule-2027: refund date estimator. UPDATE OPEN date when the IRS announces the 2027 filing season start (January) and the EITC/ACTC date |
 | audit_layout.js | Layout check: node scripts/audit_layout.js $(ls *.html tools/*.html embed/*.html) with a local server on :8765. Flags sideways scroll, overflow, clipped/narrow inputs at 360/768/1024/1440px |
 | build_limits2027.py | /tools/2027-401k-ira-hsa-limits (IR-2026-136, Rev. Proc. 2026-24) |
+| build_fed_calendar_print.py + render_fed_calendar.js | Printable 2027 federal pay calendar -> downloads/2027-federal-pay-calendar.pdf and assets/2027-federal-pay-calendar.png |
+| build_fed_calendar_page.py | /tools/2027-federal-pay-calendar download page (sets og:image to the calendar) |
+| ../js/share.js | "Copy link to this result" on every calculator; reads ?fieldId=value from the URL |
+| test_share_links.js | node scripts/test_share_links.js $(ls tools/*.html) with a local server on :8765 |

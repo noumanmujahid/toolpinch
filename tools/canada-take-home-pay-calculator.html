@@ -85,4 +85,4 @@ const rows=[['Federal tax'+(qc?' (after 16.5% Quebec abatement)':''),fed,1],[p[0
 const net=g-rows.reduce((a,r)=>a+r[1],0);renderRes($('cResult'),g,rows,net,fmt,$('per').value);
 $('cResult').insertAdjacentHTML('beforeend','<p class="tp-note">Taxable income '+fmt(ti)+'.'+extra+'</p>')}
 document.addEventListener('DOMContentLoaded',()=>{['cGross','cProv','cRrsp','per'].forEach(id=>$(id).addEventListener('input',run));
-document.querySelectorAll('[data-action="ca-pay"]').forEach(b=>b.addEventListener('click',run));run()})})();</script></body></html>
+document.querySelectorAll('[data-action="ca-pay"]').forEach(b=>b.addEventListener('click',run));run()})})();</script><script src="/js/share.js" defer></script></body></html>

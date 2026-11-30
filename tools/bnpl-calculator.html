@@ -50,4 +50,4 @@ h='<p class="tp-big"><strong>'+f(pay)+'</strong> a month for '+n+' months</p><di
 '<tr><td>Amount financed</td><td class="n">'+f(P)+'</td></tr><tr><td>Interest</td><td class="n">'+f(int)+'</td></tr>'+(late?'<tr><td>Late fees</td><td class="n">'+f(late)+'</td></tr>':'')+
 '<tr class="tot"><td>Total paid</td><td class="n">'+f(tot)+'</td></tr></tbody></table></div><p>Financing costs <b>'+f(tot-p)+'</b> ('+(p?(100*(tot-p)/p).toFixed(1):0)+'% of the price) compared with paying up front.</p>'}
 $('bR').innerHTML=h}
-document.addEventListener('DOMContentLoaded',()=>{['bP','bT','bN','bA','bD','bL','bM'].forEach(i=>$(i).addEventListener('input',run));document.querySelectorAll('[data-action="bnpl"]').forEach(b=>b.addEventListener('click',run));run()})})();</script></body></html>
+document.addEventListener('DOMContentLoaded',()=>{['bP','bT','bN','bA','bD','bL','bM'].forEach(i=>$(i).addEventListener('input',run));document.querySelectorAll('[data-action="bnpl"]').forEach(b=>b.addEventListener('click',run));run()})})();</script><script src="/js/share.js" defer></script></body></html>

@@ -145,6 +145,6 @@ html = ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="
         '<div class="mc-trust"><span>Official guidance</span><span>No signup</span><span>Printable checklist</span></div></div>'
         f'{calc}</div></section><article class="mc-wrap mc-depth mc-tool-content">{body}'
         '<section class="mc-faq"><h2>Frequently asked questions</h2>' + ''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q, a in faqs)
-        + f'</section></article></main>{footer}<script src="/js/money-clock.js"></script>{script}</body></html>')
+        + f'</section></article></main>{footer}<script src="/js/money-clock.js"></script>{script}<script src="/js/share.js" defer></script></body></html>')
 open('tools/emergency-supply-calculator.html', 'w', encoding='utf-8').write(html)
 print('written', len(html))

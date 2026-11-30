@@ -143,7 +143,8 @@ Monday, January 4 (pay period 25 of 2026) and the last is Monday, December 20 (p
 <li><strong>Use-or-lose deadline:</strong> schedule excess annual leave in writing by Saturday, November 27, 2027 (end of pay period 23).</li>
 <li><strong>Holiday-shifted deposits:</strong> January 19, February 16, July 6 and October 12, 2027, and January 18, 2028.</li></ul></section>
 
-<p>Need today's pay period? Use <a href="/tools/what-pay-period-is-it">What pay period is it?</a><a href="/tools/federal-holidays-2027">Federal holidays 2027</a><a href="/tools/military-pay-dates-2027">Military pay dates 2027</a> For 2027 salaries, see the <a href="/tools/gs-pay-scale-2027">GS pay scale 2027</a>.</p>
+<p class="tp-answer"><strong>New:</strong> <a href="/tools/2027-federal-pay-calendar">download the free printable 2027 federal pay calendar (PDF)</a> with every NFC payday and holiday on one page.</p>
+<p>Need today's pay period? Use <a href="/tools/2027-federal-pay-calendar">Printable 2027 pay calendar</a><a href="/tools/what-pay-period-is-it">What pay period is it?</a><a href="/tools/federal-holidays-2027">Federal holidays 2027</a><a href="/tools/military-pay-dates-2027">Military pay dates 2027</a> For 2027 salaries, see the <a href="/tools/gs-pay-scale-2027">GS pay scale 2027</a>.</p>
 
 <section><h2>NFC pay period calendar 2027 (all 26 pay periods)</h2>
 <p>Every pay period is 14 days, from Sunday to the Saturday two weeks later. Pay dates are for agencies paid by NFC; other payroll providers are listed below.</p>
@@ -231,7 +232,7 @@ html = ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="
         '<div class="mc-trust"><span>No signup</span><span>OPM and NFC rules</span><span>Calendar export</span></div></div>'
         f'{calc}</div></section><article class="mc-wrap mc-depth mc-tool-content">{body}'
         '<section class="mc-faq"><h2>Frequently asked questions</h2>' + ''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q, a in faqs)
-        + f'</section></article></main>{footer}<script src="/js/money-clock.js"></script>{script}</body></html>')
+        + f'</section></article></main>{footer}<script src="/js/money-clock.js"></script>{script}<script src="/js/share.js" defer></script></body></html>')
 open('tools/federal-pay-periods-2027.html', 'w', encoding='utf-8').write(html)
 print('written', len(html))
 for c in cal2027:

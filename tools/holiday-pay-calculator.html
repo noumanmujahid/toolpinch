@@ -58,4 +58,4 @@ let t='<p class="tp-big"><strong>'+f(tot)+'</strong> gross pay for the week</p><
 (off?'<tr><td>Paid holiday not worked ('+p+' h)</td><td class="n">'+f(off)+'</td></tr>':'')+'<tr class="tot"><td>Total gross pay</td><td class="n">'+f(tot)+'</td></tr></tbody></table></div>';
 t+='<p>Working the holiday adds <b>'+f(h*r*mu)+'</b> for those '+h+' hours, '+(mu>1?f(prem)+' more than at your regular rate.':'the same as a normal day.')+'</p>';
 t+='<p class="tp-note">Gross pay before taxes. Federal law does not require holiday premium pay; check your employer\'s policy or union contract.</p>';$('hRes').innerHTML=t}
-document.addEventListener('DOMContentLoaded',()=>{['hR','hM','hH','hO','hP','hC'].forEach(i=>$(i).addEventListener('input',run));document.querySelectorAll('[data-action="hol"]').forEach(b=>b.addEventListener('click',run));run()})})();</script></body></html>
+document.addEventListener('DOMContentLoaded',()=>{['hR','hM','hH','hO','hP','hC'].forEach(i=>$(i).addEventListener('input',run));document.querySelectorAll('[data-action="hol"]').forEach(b=>b.addEventListener('click',run));run()})})();</script><script src="/js/share.js" defer></script></body></html>
